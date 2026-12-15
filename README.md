@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Nasratullah+%28Nash%29+%F0%9F%91%8B;Desarrollador+de+software+junior;Ingenier%C3%ADa+Inform%C3%A1tica+%C2%B7+UCJC;M%C3%B3vil%2C+backend%2C+IoT+y+datos" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Nasratullah+%28Nash%29+%F0%9F%91%8B;Software+Developer+%40+Docuten;Ingenier%C3%ADa+Inform%C3%A1tica+%C2%B7+UCJC;M%C3%B3vil%2C+backend%2C+IoT+y+datos" alt="Typing SVG" />
 
 <a href="https://nasratullahjabarkhil.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;<a href="https://www.linkedin.com/in/nash-jabarkhil-274b9b178/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=nasratullahjabarkhil&label=Visitas&color=2563eb&style=for-the-badge" alt="Visitas al perfil"/>
 
@@ -10,11 +10,11 @@
 
 ### 🙋‍♂️ Sobre mí
 
-- 👋 Me llamo Nasratullah, pero todo el mundo me llama **Nash**. Soy **desarrollador de software junior** en Madrid.
+- 👋 Me llamo Nasratullah, pero todo el mundo me llama **Nash**. Soy **desarrollador de software en [Docuten](https://www.docuten.com)** (Madrid).
 - 🎓 Estudio **4º de Ingeniería Informática** en la **Universidad Camilo José Cela**, después de formarme como **Técnico en Desarrollo de Aplicaciones Multiplataforma (DAM)**.
-- 💼 He hecho prácticas como **desarrollador en Alcandora Publicidad**, creando componentes de interfaz y flujos de datos en **Flutter** y trabajando con **Git/GitLab** (ramas, revisiones de código e incidencias).
+- 💼 En Docuten desarrollo **backend con Java y Spring Boot**, integro **APIs REST**, trabajo con bases de datos y resuelvo incidencias en entornos reales (y Angular cuando toca). Entré de prácticas y antes las hice también en **Alcandora Publicidad** con Flutter y GitLab.
 - 🧩 Trabajo en **móvil** (Flutter, Android con Java, React Native), **backend** (Java con Spring Boot e Hibernate, Python con Flask, APIs REST) y **bases de datos** (MySQL, PostgreSQL, SQLite, SQL Server).
-- 🛰️ Me interesan el **IoT**, los **sistemas distribuidos**, el **Big Data** y la **IA aplicada**.
+- 🔐 Me interesan la **ciberseguridad**, el **IoT**, los **sistemas distribuidos** y la **IA aplicada**.
 - 🌍 Hablo **5 idiomas**: dari y pastún (nativos), español (C2), inglés (B2) y noruego (B1). También trabajo como **intérprete** en programas de atención a refugiados.
 - 📫 Más sobre mí en mi [**portfolio**](https://nasratullahjabarkhil.github.io/portfolio/) y en [**LinkedIn**](https://www.linkedin.com/in/nash-jabarkhil-274b9b178/).
 
