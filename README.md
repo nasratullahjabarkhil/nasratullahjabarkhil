@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Nasratullah+%28Nash%29+%F0%9F%91%8B;Estudiante+de+Ingenier%C3%ADa+Inform%C3%A1tica;Apps+m%C3%B3viles%2C+web%2C+IoT+y+datos" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=800&color=2563EB&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Nasratullah+%28Nash%29+%F0%9F%91%8B;Desarrollador+de+software+junior;Ingenier%C3%ADa+Inform%C3%A1tica+%C2%B7+UCJC;M%C3%B3vil%2C+backend%2C+IoT+y+datos" alt="Typing SVG" />
 
 <a href="https://nasratullahjabarkhil.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visitar-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>&nbsp;<a href="https://www.linkedin.com/in/nasratullah-jabarkhil-jabarkhil-274b9b178/"><img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;<img src="https://komarev.com/ghpvc/?username=nasratullahjabarkhil&label=Visitas&color=2563eb&style=for-the-badge" alt="Visitas al perfil"/>
 
@@ -10,20 +10,24 @@
 
 ### 🙋‍♂️ Sobre mí
 
-- 👋 Me llamo Nasratullah, pero todo el mundo me llama **Nash**.
-- 🎓 Estudiante de **4º de Ingeniería Informática** en la **Universidad Camilo José Cela**.
-- 📱 Últimamente construyendo **apps móviles multiplataforma con React Native + Expo**.
-- 🛰️ Me interesan el **IoT** (LoRaWAN, sensores), los **sistemas distribuidos**, el **Big Data** y la **IA aplicada**.
-- 💼 Más sobre mí en mi [**portfolio**](https://nasratullahjabarkhil.github.io/portfolio/) y en [**LinkedIn**](https://www.linkedin.com/in/nasratullah-jabarkhil-jabarkhil-274b9b178/).
+- 👋 Me llamo Nasratullah, pero todo el mundo me llama **Nash**. Soy **desarrollador de software junior** en Madrid.
+- 🎓 Estudio **4º de Ingeniería Informática** en la **Universidad Camilo José Cela**, después de formarme como **Técnico en Desarrollo de Aplicaciones Multiplataforma (DAM)**.
+- 💼 He hecho prácticas como **desarrollador en Alcandora Publicidad**, creando componentes de interfaz y flujos de datos en **Flutter** y trabajando con **Git/GitLab** (ramas, revisiones de código e incidencias).
+- 🧩 Trabajo en **móvil** (Flutter, Android con Java, React Native), **backend** (Java con Spring Boot e Hibernate, Python con Flask, APIs REST) y **bases de datos** (MySQL, PostgreSQL, SQLite, SQL Server).
+- 🛰️ Me interesan el **IoT**, los **sistemas distribuidos**, el **Big Data** y la **IA aplicada**.
+- 🌍 Hablo **5 idiomas**: dari y pastún (nativos), español (C2), inglés (B2) y noruego (B1). También trabajo como **intérprete** en programas de atención a refugiados.
+- 📫 Más sobre mí en mi [**portfolio**](https://nasratullahjabarkhil.github.io/portfolio/) y en [**LinkedIn**](https://www.linkedin.com/in/nasratullah-jabarkhil-jabarkhil-274b9b178/).
 
 ---
 
 ### 🛠️ Tecnologías
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,react,nodejs,flask,java,cpp,arduino&perline=10" alt="Lenguajes y frameworks"/>
+  <img src="https://skillicons.dev/icons?i=java,py,js,ts,dart,php,r,cpp,html,css&perline=10" alt="Lenguajes"/>
   <br/>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,aws,linux,vscode&perline=10" alt="Herramientas"/>
+  <img src="https://skillicons.dev/icons?i=flutter,react,spring,flask,nodejs,mysql,postgres,sqlite&perline=10" alt="Frameworks y bases de datos"/>
+  <br/>
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,aws,linux,androidstudio,postman,selenium,vscode&perline=10" alt="Herramientas"/>
 </p>
 
 ---
